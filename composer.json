@@ -1,5 +1,5 @@
 {
-    "name": "hoyvoy/laravel-cross-database-subqueries",
+    "name": "vhunakoshi/laravel-cross-database-subqueries",
     "description": "Eloquent cross database compatibility in subqueries",
     "type": "library",
     "require": {
