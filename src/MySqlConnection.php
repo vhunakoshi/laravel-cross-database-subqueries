@@ -1,8 +1,8 @@
 <?php
 
-namespace Hoyvoy\CrossDatabase;
+namespace Vhunakoshi\CrossDatabase;
 
-use Hoyvoy\CrossDatabase\Query\Grammars\MySqlGrammar as MySqlQueryGrammar;
+use Vhunakoshi\CrossDatabase\Query\Grammars\MySqlGrammar as MySqlQueryGrammar;
 use Illuminate\Database\MySqlConnection as IlluminateMySqlConnection;
 
 class MySqlConnection extends IlluminateMySqlConnection implements CanCrossDatabaseShazaamInterface

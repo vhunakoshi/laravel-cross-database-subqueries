@@ -1,10 +1,10 @@
 <?php
 
-namespace Hoyvoy\CrossDatabase\Connectors;
+namespace Vhunakoshi\CrossDatabase\Connectors;
 
-use Hoyvoy\CrossDatabase\MySqlConnection;
-use Hoyvoy\CrossDatabase\PostgresConnection;
-use Hoyvoy\CrossDatabase\SqlServerConnection;
+use Vhunakoshi\CrossDatabase\MySqlConnection;
+use Vhunakoshi\CrossDatabase\PostgresConnection;
+use Vhunakoshi\CrossDatabase\SqlServerConnection;
 use Illuminate\Database\Connection;
 use Illuminate\Database\Connectors\ConnectionFactory as IlluminateConnectionFactory;
 use PDO;

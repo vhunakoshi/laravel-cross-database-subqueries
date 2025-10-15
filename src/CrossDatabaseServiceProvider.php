@@ -1,8 +1,8 @@
 <?php
 
-namespace Hoyvoy\CrossDatabase;
+namespace Vhunakoshi\CrossDatabase;
 
-use Hoyvoy\CrossDatabase\Connectors\ConnectionFactory;
+use Vhunakoshi\CrossDatabase\Connectors\ConnectionFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\ServiceProvider;
 

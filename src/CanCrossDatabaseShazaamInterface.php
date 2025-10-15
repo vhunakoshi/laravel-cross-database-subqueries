@@ -1,6 +1,6 @@
 <?php
 
-namespace Hoyvoy\CrossDatabase;
+namespace Vhunakoshi\CrossDatabase;
 
 interface CanCrossDatabaseShazaamInterface
 {

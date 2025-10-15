@@ -16,18 +16,18 @@
     },
     "autoload": {
         "psr-4": {
-            "Hoyvoy\\CrossDatabase\\": "src/"
+            "Vhunakoshi\\CrossDatabase\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Hoyvoy\\Tests\\" : "tests"
+            "Vhunakoshi\\Tests\\" : "tests"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Hoyvoy\\CrossDatabase\\CrossDatabaseServiceProvider"
+                "Vhunakoshi\\CrossDatabase\\CrossDatabaseServiceProvider"
             ]
         }
     }
